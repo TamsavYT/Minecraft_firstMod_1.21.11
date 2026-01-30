@@ -2,6 +2,7 @@ package net.freeze.newmod;
 
 import net.fabricmc.api.ModInitializer;
 
+import net.freeze.newmod.item.ModItems;
 import org.slf4j.Logger;
 import org.slf4j.LoggerFactory;
 
@@ -12,7 +13,6 @@ public class Newmod implements ModInitializer {
 
 	@Override
 	public void onInitialize() {
-
-		LOGGER.info("Hello Fabric world!");
+		ModItems.registerModItems();
 	}
 }
